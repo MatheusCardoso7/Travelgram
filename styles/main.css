@@ -9,3 +9,17 @@ main img {
   width: 286px;
   height: 286px;
 }
+
+@media (width <= 61em) {
+  main.container {
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 1rem 0 0 0;
+  }
+
+  main img {
+    width: 328px;
+    height: 328px;
+  }
+}

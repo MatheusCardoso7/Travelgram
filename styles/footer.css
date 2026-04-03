@@ -3,9 +3,23 @@ footer {
   gap: 24px;
   padding-block: 24px;
 
-  font: 14/150% var(--font-family)
+  font: 14/150% var(--font-family);
 }
 
 footer span:nth-child(1) {
-margin-right: auto;
+  margin-right: auto;
+}
+
+@media (width <= 61em) {
+  footer span:nth-child(1) {
+    margin: 0;
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  footer {
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+  }
 }
